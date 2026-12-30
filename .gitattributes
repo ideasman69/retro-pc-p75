@@ -1,0 +1,24 @@
+# Preserve DOS line endings on all checkouts; keep original binaries byte-for-byte.
+*.BAT -text
+*.SYS -text
+*.COM -text
+*.EXE -text
+*.TXT -text
+*.INI -text
+*.INF -text
+*.DOS -text
+*.386 -text
+*.EX -text
+*.jpeg -text
+*.md text eol=lf
+
+# Preserve supplied driver/MTCP payload byte-for-byte, including compressed setup files.
+drivers/** -text
+MTCP/** -text
+archive/drivers/** -text
+config/windows/** -text
+archive/config/fresh-build/*.CFG -text
+*.CFG -text
+*.img -text
+*.webp -text
+*.csv -text

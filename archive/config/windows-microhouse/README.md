@@ -1,0 +1,2 @@
+# Historical Windows INIs — Micro House experiment
+Owner-supplied 29 December 2026 snapshots, byte-for-byte. SYSTEM.INI still references the unsuccessful MH32BIT.386 and earlier temporary swapfile. **Do not restore these wholesale.** Reference only for native S3, Creative, Logitech and Realtek settings. Reinstall drivers and configure through Windows; see [fresh install](../../../install.md). Final post-Ontrack INIs are now in [config/windows](../../../config/windows/README.md). Machine-specific settings retained in this private archive; no PWL files included.

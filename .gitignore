@@ -1,0 +1,19 @@
+# Local working files and full disk images (private restore repo)
+/backups/
+/private/
+*.img
+!/media/ontrack-9.57.img
+*.img.[0-9][0-9][0-9]
+retrop75-*.[0-9][0-9][0-9]
+*.[Pp][Ww][Ll]
+*.dd
+*.raw
+*.vhd
+*.vhdx
+*.e01
+*.E01
+/MTCP/*.log
+.DS_Store
+Thumbs.db
+Desktop.ini
+*~

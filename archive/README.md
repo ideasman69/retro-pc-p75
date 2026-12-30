@@ -1,0 +1,3 @@
+# Archive
+
+Historical evidence only. Do not deploy these files over the active configuration without reading their notes. [Creative baseline](config/creative-baseline/README.md) preserves exact owner-supplied startup files after the fresh install and SBBASIC. The checksum manifest covers every Git-trackable non-Markdown file except itself. [Image record](image-record.md) separately records disk-image filename and computed hashes. Live mTCP config and FTP password are intentionally trackable and included in the manifest. Historical SHSUCDX v3.09 and the original 386-oriented UNISOUND README are kept for reference.
