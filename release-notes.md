@@ -13,3 +13,8 @@ Review boot script against actual machine paths: SHSUCDX /C high and before SMAR
 
 - Recovered 29 owner-uploaded component photographs, including component/PCB sides, label and connector views. See [photo gallery](photos/hardware/README.md) for original filename mapping.
 - Added links in relevant component documentation and refreshed the checksum manifest. No changes to boot configuration, Windows configuration, drivers, or mTCP files.
+
+## Final BIOS and POST evidence — 31 December 2026
+
+- Added all eight final owner-supplied BIOS/POST photographs and transcribed all six setup screens. Corrected boot order to A,C and primary slave to Auto.
+- Recorded POST-confirmed 75 MHz CPU, 256 KB Pipelined Burst L2, EDO rows 2/3, 6488MB LBA Mode 4 HDD and Mode 4 CD-ROM, serial/parallel addresses and PCI IRQs (IDE 14, Realtek 11, S3 10). Updated related restoration docs and rebuilt checksum manifest. No changes to startup files, drivers or Windows/mTCP configuration.

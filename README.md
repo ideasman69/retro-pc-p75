@@ -15,7 +15,7 @@ The table records the owner's identified components, not the earlier candidate s
 | Motherboard | Lucky Star LS-P54CE Rev F; S/N 4219644; Award BIOS F06 (12 Aug 1996) |
 | CPU | Intel Pentium P54C, 75 MHz; marking PCPU3V90 SZ995 |
 | Memory | 16 MB (2 × 8 MB LG Semicon 60 ns EDO SIMMs) |
-| L2 cache | 256 KB onboard; no COAST module |
+| L2 cache | 256 KB onboard Pipelined Burst (confirmed by POST); no COAST module |
 | Video | Diamond Stealth 64 DRAM T PCI B1, S3 Trio64 86C764X, 2 MB DRAM |
 | Sound | Creative CT2900 ViBRA 16S ISA; Yamaha YMF289B-S |
 | Ethernet | Surecom EP-320X-R PCI, Realtek RTL8139C |
@@ -50,7 +50,7 @@ The table records the owner's identified components, not the earlier candidate s
 - **[Fresh install and acceptance sequence](install.md)**
 - [Disk benchmarks](benchmarks.md)
 
-- [Motherboard, BIOS and resources](motherboard.md)
+- [Motherboard, BIOS and resources](motherboard.md) · [Final BIOS and POST photographs](photos/bios/README.md)
 - [Graphics](graphics.md)
 - [Sound](sound.md)
 - [Network](network.md) and [mTCP](mtcp.md)

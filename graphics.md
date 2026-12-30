@@ -1,6 +1,6 @@
 # Graphics — Diamond Stealth 64 DRAM T
 
-[Original component photographs](photos/hardware/graphics/).
+[Original component photographs](photos/hardware/graphics/). Final POST lists PCI 5333:8811, IRQ 10 (bus 0, device 17, function 0).
 
 PCI B1; S3 Trio64 86C764X, marking B0C2AA 9543 KC145. 2 MB DRAM via four Hyundai HY514260BJC-60 chips.
 

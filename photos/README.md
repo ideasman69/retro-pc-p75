@@ -1,6 +1,6 @@
 # Photographic evidence
 
-Original bytes retained; semantic filenames for front-panel photos with original filenames documented in [wiring](../front-panel.md). Memory screenshots retain original filenames and are referenced in [validation](../validation.md). [Installed hardware photo gallery](hardware/README.md) contains 29 identified component photographs with their source filenames. BIOS screenshots are not included in this photo restoration.
+Original bytes retained; semantic filenames for front-panel photos with original filenames documented in [wiring](../front-panel.md). Memory screenshots retain original filenames and are referenced in [validation](../validation.md). [Installed hardware photo gallery](hardware/README.md) contains 29 identified component photographs with their source filenames. [Final BIOS and POST gallery](bios/README.md) contains all eight original screenshots from 31 December 2026.
 
 # Additional owner-supplied evidence — 29–30 December 2026
 
