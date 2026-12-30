@@ -1,5 +1,7 @@
 # Graphics — Diamond Stealth 64 DRAM T
 
+[Original component photographs](photos/hardware/graphics/).
+
 PCI B1; S3 Trio64 86C764X, marking B0C2AA 9543 KC145. 2 MB DRAM via four Hyundai HY514260BJC-60 chips.
 
 ## Windows

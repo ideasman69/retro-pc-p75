@@ -8,4 +8,4 @@ Total Peripherals Baby AT beige desktop; front-panel turbo/reset/keylock control
 - Lite-On LTN-526 52× IDE ATAPI optical drive; data CD reads confirmed. CD audio analog path and playback remain unverified.
 - PS/2 mouse works in Windows; No DOS mouse driver by owner choice; CuteMouse omitted.
 
-Photographs of the switch/LED panel are linked from the wiring document. Whole case, drives, PSU and other component photo evidence can be added when identified files are available.
+Photographs of the switch/LED panel are linked from the wiring document. Original component photographs: [case](photos/hardware/case/), [floppy drives](photos/hardware/floppy/), [optical drive](photos/hardware/cdrom/), [PSU](photos/hardware/power/).

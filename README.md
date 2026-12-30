@@ -8,7 +8,7 @@ A practical mid-1990s desktop for Windows 3.11 and DOS games, built with period 
 
 ## Installed hardware
 
-The table records the owner's identified components, not the earlier candidate shortlist.
+The table records the owner's identified components, not the earlier candidate shortlist. See the [installed hardware photo gallery](photos/hardware/README.md) for original photographs, component markings, serial labels, connectors and PCB views.
 
 | Component | Installed |
 |---|---|
@@ -56,6 +56,7 @@ The table records the owner's identified components, not the earlier candidate s
 - [Network](network.md) and [mTCP](mtcp.md)
 - [Storage](storage.md), [case and drives](case-drives.md), [power](power.md)
 - [Front-panel wiring](front-panel.md)
+- [Hardware photo gallery](photos/hardware/README.md) and [diagnostic photo index](photos/README.md)
 - [Windows installation](windows.md)
 - [Startup configuration and restore instructions](config/README.md)
 - [Driver inventory and provenance](drivers/README.md)

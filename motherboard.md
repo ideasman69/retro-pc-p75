@@ -4,6 +4,8 @@
 
 Lucky Star LS-P54CE Rev F (serial 4219644), Award F06, 12 August 1996; BIOS screen identifier 2A59GL1C. Intel Pentium P54C, reported marking PCPU3V90 SZ995, running 75 MHz. 16 MB via 2×8 MB LG Semicon 60 ns EDO; 256 KB onboard L2, no COAST fitted. Memtest86+ v4.10 reported Intel i430VX, Pentium 74.5 MHz, 16 MB and seven completed passes with zero errors. L2 reported unknown; independent cache and jumper verification remain outstanding.
 
+[Motherboard and CPU photos](photos/hardware/motherboard/) · [Installed RAM photos](photos/hardware/memory/).
+
 [Board settings reference](https://www.elhvb.com/webhq/models/pentium/lsp54cef.htm) (reference from original handover; verify actual revision before changing jumpers).
 
 ## Recorded Award BIOS settings

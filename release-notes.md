@@ -8,3 +8,8 @@
 
 ## Carry-over for separate 386 project
 Review boot script against actual machine paths: SHSUCDX /C high and before SMARTDRV, test SMARTDRV cache size and CD detection; apply binary FTP client transfers and optionally FTPSRV_CLOBBER_FILES true. Revisit Windows 32-bit disk/file access with that machine’s separately validated overlay/driver/geometry and 8 MB RAM. Do not copy P75 BIOS settings, Realtek packet driver, P75 swap/cache values or config exports into the 386. This revision does not change the 386 archive.
+
+## Hardware photo restoration — 31 December 2026
+
+- Recovered 29 owner-uploaded component photographs, including component/PCB sides, label and connector views. See [photo gallery](photos/hardware/README.md) for original filename mapping.
+- Added links in relevant component documentation and refreshed the checksum manifest. No changes to boot configuration, Windows configuration, drivers, or mTCP files.

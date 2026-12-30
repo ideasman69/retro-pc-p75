@@ -1,5 +1,7 @@
 # Sound — Creative CT2900
 
+[Original component photographs](photos/hardware/sound/).
+
 ISA Sound Blaster 16 / ViBRA 16S; CT2504-TCQ; Yamaha YMF289B-S reported on the installed card. Retain this card rather than swapping the stable ESS card from the 386 for now.
 
 | Resource | Value |

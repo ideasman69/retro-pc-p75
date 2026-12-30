@@ -1,5 +1,7 @@
 # Storage
 
+[Original component photographs](photos/hardware/hard-drive/).
+
 Fujitsu MPE3064AT-FL IDE hard disk, nominal 6.48 GB. Owner observed a primary approximately 2 GB partition (C:) and secondary approximately 2 GB partition (D:). D: previously contained drivers and software and is being retained as an installation-source repository. Remaining disk space, exact sizes, partition table, CHS/LBA geometry and BIOS capacity require FDISK/status and IDE identification rather than inference.
 
 | Drive | Role |
