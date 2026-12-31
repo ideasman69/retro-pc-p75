@@ -4,9 +4,19 @@
 
 Beige desktop case with front-panel turbo/reset/keylock control and LEDs. See [detailed front-panel wiring](front-panel.md) for labelled PCB connections and turbo testing.
 
-![Case front](photos/case-drives/case-front.webp)
+### Completed machine — 31 December 2026
 
-![Case rear](photos/case-drives/case-rear.webp)
+![Completed P75 front](photos/case-drives/case-completed-front.webp)
+
+The front shows the original Total Peripherals badge, status LEDs, turbo/reset controls and keylock; drive bays house the Lite-On CD-ROM, Mitsubishi 3.5-inch floppy and TEAC 5.25-inch floppy.
+
+![Completed P75 rear](photos/case-drives/case-completed-rear.webp)
+
+The rear shows the installed expansion-card brackets, external connectors and PSU. Connector presence alone does not establish functionality.
+
+### Earlier case photographs
+
+[Front before assembly](photos/case-drives/case-front.webp) · [Rear before assembly](photos/case-drives/case-rear.webp).
 
 ## Fixed disk — Fujitsu MPE3064AT-FL
 

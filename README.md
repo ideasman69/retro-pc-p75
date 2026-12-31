@@ -9,8 +9,10 @@ A practical mid-1990s desktop for Windows 3.11 and DOS games, assembled from per
 
 | | |
 |---|---|
-| [![Baby AT case](photos/case-drives/case-front.webp)](case-drives.md) | [![Lucky Star motherboard](photos/motherboard/board-top.webp)](motherboard.md) |
-| Case before assembly | Installed motherboard |
+| [![Completed P75 front](photos/case-drives/case-completed-front.webp)](case-drives.md) | [![Completed P75 rear](photos/case-drives/case-completed-rear.webp)](case-drives.md) |
+| Completed machine — front | Completed machine — rear |
+
+[Installed motherboard photograph](photos/motherboard/board-top.webp) · [Earlier case photographs](photos/case-drives/README.md)
 
 ## Installed hardware
 

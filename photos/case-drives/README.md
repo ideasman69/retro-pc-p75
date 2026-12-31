@@ -42,3 +42,5 @@ See also [front-panel wiring photographs](front-panel/README.md) and [storage do
 |---|---|---|
 | [Front before assembly](case-front.webp) | `IMG_B23A6166-9B68-4429-BEFE-5FBE75600013.webp` | 1536 × 1152 |
 | [Rear before assembly](case-rear.webp) | `IMG_C3ABDCF8-80B3-4BDD-B84D-DC92D145577E.webp` | 1536 × 1152 |
+| [Completed machine — front](case-completed-front.webp) | `IMG_CFCE632A-1D56-4CEA-90C6-41ED6B841FD2.webp` | 1536 × 1152 |
+| [Completed machine — rear](case-completed-rear.webp) | `IMG_25B51EA2-7BDE-48BD-965B-EB122E5F8824.webp` | 1536 × 1152 |

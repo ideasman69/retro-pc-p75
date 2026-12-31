@@ -24,3 +24,7 @@ Review boot script against actual machine paths: SHSUCDX /C high and before SMAR
 - Aligned photographic layout and hardware documentation with the separate completed 386 project; individual component pages now show representative original photographs and link complete galleries. Historical MEM screenshots moved into diagnostics, with descriptive names for the two original Creative baseline photos.
 - Added per-gallery original filename mappings and machine-readable photo inventory under archive/metadata; consolidated index and installation navigation. Preserved all original photo bytes and all existing deployment paths and payloads.
 - Rebuilt repository SHA-256 manifest for the new paths. No operating-system configuration, driver, media image or mTCP runtime file changes. The source archive remains separate from the physical disk image and the 386 repo.
+
+## Completed case photographs — 31 December 2026
+
+- Added two original owner-supplied photographs of the fully assembled machine (front and rear); used them in the main README and case documentation. Earlier case photographs retained as restoration history. Updated gallery provenance, photo inventory and checksum manifest; no changes to configuration or runtime payloads.
