@@ -1,6 +1,24 @@
 # Network — Surecom EP-320X-R
 
-[Original component photographs](photos/hardware/network/).
+## Identification
+
+| Field | Installed card |
+|---|---|
+| Manufacturer / model | Surecom EP-320X-R |
+| Controller | Realtek RTL8139C |
+| Rear label | EP-320X-R-1/6A [4.0]; Y-P105080 001706 |
+| Interface | PCI |
+| PCI vendor:device | 10EC:8139 |
+| POST resource | IRQ 11; bus 0, device 13, function 0 |
+| DOS packet software interrupt | 60h (not the physical IRQ) |
+
+![RTL8139C component side](photos/network/rtl8139c-component-side.webp)
+
+![Surecom solder side and identification label](photos/network/rtl8139c-solder-side.webp)
+
+[Complete network gallery](photos/network/README.md).
+
+## Configuration
 
 PCI Realtek RTL8139C. Windows for Workgroups Realtek driver installed and confirmed working with SMB shares to retrieve games. Final POST reports PCI 10EC:8139 at IRQ 11 (bus 0, device 13, function 0); see [BIOS resources](motherboard.md). Actual IP, MAC, machine name, I/O and exact installed driver version still to be recorded. The supplied mTCP files include private machine-specific settings and FTP credentials; these are retained and trackable in the private repo by explicit owner request.
 

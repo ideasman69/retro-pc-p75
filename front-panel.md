@@ -105,6 +105,10 @@ Perform continuity, resistance and diode-mode tests with all front-panel harness
 ## Photographic references
 
 Original owner-supplied photographs from the 28 December 2026 P75 build conversation (included below):
+![Front-panel PCB](photos/case-drives/front-panel/pcb-front.jpeg)
+
+[Complete front-panel photo gallery](photos/case-drives/front-panel/README.md).
+
 - [pcb-front.jpeg](photos/case-drives/front-panel/pcb-front.jpeg) (original IMG_82F1F2BA-80BF-480E-9014-73713C378E68.jpeg) — PCB front.
 - [pcb-front-alternate.jpeg](photos/case-drives/front-panel/pcb-front-alternate.jpeg) (original IMG_1EA4BAFF-11EA-413A-A244-A77A198FEFA2.jpeg) — PCB front, alternate angle.
 - [pcb-rear-harness.jpeg](photos/case-drives/front-panel/pcb-rear-harness.jpeg) (original IMG_2BCB56AD-ECB2-423C-8C54-F8A2C915FEDB.jpeg) — PCB rear with harnesses.

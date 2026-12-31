@@ -4,7 +4,24 @@
 
 Lucky Star LS-P54CE Rev F (serial 4219644), Award Modular BIOS v4.51PG, F06 release 12 August 1996; setup ID 2A59GL1C; POST ID `08/12/96-i430VX,UMC8669-2A59GL1CC-00`. Award Plug and Play BIOS Extension v1.0A. Intel Pentium P54C, reported marking PCPU3V90 SZ995, running 75 MHz (POST PENTIUM-S, co-processor installed). Intel i430VX, 16 MB via 2×8 MB LG Semicon 60 ns EDO, POST reports EDO rows 2 and 3, no SDRAM. 256 KB onboard L2, POST identifies Pipelined Burst; no COAST fitted. Memtest86+ v4.10 reported Pentium 74.5 MHz, 16 MB and seven completed passes with zero errors; it did not identify L2, so independent cache performance and jumper verification remain optional.
 
-[Motherboard and CPU photos](photos/hardware/motherboard/) · [Installed RAM photos](photos/hardware/memory/) · [Final BIOS and POST photographs](photos/bios/README.md).
+## Board, CPU and memory photographs
+
+![Lucky Star LS-P54CE component side](photos/motherboard/board-top.webp)
+
+| Identification | Observed |
+|---|---|
+| Board | LS-P54CE Rev F, serial 4219644 |
+| Chipset | Intel i430VX; UMC8669 BIOS identification |
+| CPU | Pentium P54C, PCPU3V90 SZ995; configured and detected at 75 MHz |
+| RAM | 2 × 8 MB LG Semicon EDO, 60 ns |
+| Cache | 256 KB pipelined burst reported at POST, no COAST module |
+| Battery | CR2032, 3 V cell visible |
+
+![CPU marking and surrounding jumper area](photos/motherboard/cpu-chipset-jumpers.webp)
+
+![LG Semicon EDO SIMMs](photos/motherboard/lg-edo-simms.webp)
+
+[Board underside](photos/motherboard/board-underside.webp) · [Serial label](photos/motherboard/serial-4219644.webp) · [Installed cooler](photos/motherboard/cpu-cooler-installed.jpeg). See the [complete motherboard gallery](photos/motherboard/README.md) and [final BIOS and POST photographs](photos/bios/README.md).
 
 [Board settings reference](https://www.elhvb.com/webhq/models/pentium/lsp54cef.htm) (reference from original handover; verify actual revision before changing jumpers).
 
@@ -161,6 +178,8 @@ Sound resources verified by Creative DIAGNOSE: I/O 220h, IRQ 5, low DMA 1, high 
 | 0 | 17 | 0 | 5333:8811 | Display controller | 10 |
 
 The detected disk capacity is now documented, but the exact partition table, translated CHS geometry, remaining unallocated capacity, NIC hardware I/O base and PS/2 IRQ use are not established by these screens. Preserve LBA autodetection rather than manually entering geometry.
+
+![Final POST summary and detected PCI resources](photos/bios/post-pci-summary.webp)
 
 ## Turbo
 

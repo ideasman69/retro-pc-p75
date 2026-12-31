@@ -1,6 +1,8 @@
 # Storage
 
-[Original component photographs](photos/hardware/hard-drive/).
+![Fujitsu MPE3064AT-FL manufacturer label](photos/case-drives/fujitsu-label.webp)
+
+[Drive PCB](photos/case-drives/fujitsu-pcb.jpeg) · [Connectors](photos/case-drives/fujitsu-connectors.webp) · [Case and drives gallery](photos/case-drives/README.md).
 
 Fujitsu MPE3064AT-FL IDE hard disk, nominal 6.48 GB. Owner observed a primary approximately 2 GB partition (C:) and secondary approximately 2 GB partition (D:). D: previously contained drivers and software and is being retained as an installation-source repository. Final POST confirms the Fujitsu as primary master, LBA, Mode 4, 6488MB, and the Lite-On LTN526 CD-ROM as primary slave, Mode 4. Both primary positions are set to Auto; IDE HDD Block Mode is enabled. Remaining disk space, exact partition sizes, partition table and translated CHS geometry require separate verification. See [final BIOS settings](motherboard.md).
 

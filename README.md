@@ -1,66 +1,104 @@
 # Retro PC — Pentium 75
 
-**Build:** P75 / DOS 6.22 / Windows for Workgroups 3.11  
-**Status:** Final stable build — 30 December 2026; fresh install tested, ScanDisk clean, full image acquired (computed hashes recorded)  
-**Repository:** Standalone, private restoration project. The completed AMD 386DX-40 project remains separate.
+**MS-DOS 6.22 · Windows for Workgroups 3.11**
 
-A practical mid-1990s desktop for Windows 3.11 and DOS games, built with period hardware from the owner's collection. Keep the original machine's character, retain both floppy formats, use working PS/2 input and network file transfer, and standardise the startup experience with the 386.
+**Status:** Final stable build, 30 December 2026; final BIOS documented 31 December 2026.  
+**Project:** Private, standalone restoration archive, alongside the completed AMD 386DX-40 project.
+
+A practical mid-1990s desktop for Windows 3.11 and DOS games, assembled from period hardware in the owner's collection. Both floppy formats are retained, PS/2 input works in Windows, and network file transfer and DOS boot profiles follow the same conventions as the 386.
+
+| | |
+|---|---|
+| [![Baby AT case](photos/case-drives/case-front.webp)](case-drives.md) | [![Lucky Star motherboard](photos/motherboard/board-top.webp)](motherboard.md) |
+| Case before assembly | Installed motherboard |
 
 ## Installed hardware
 
-The table records the owner's identified components, not the earlier candidate shortlist. See the [installed hardware photo gallery](photos/hardware/README.md) for original photographs, component markings, serial labels, connectors and PCB views.
+| Component | Installed hardware | Documentation |
+|---|---|---|
+| Motherboard | Lucky Star LS-P54CE Rev F; serial 4219644; Intel i430VX, Award F06 (12 Aug 1996) | [Motherboard / BIOS](motherboard.md) |
+| CPU | Intel Pentium P54C, PCPU3V90 SZ995, configured at 75 MHz | [CPU and board](motherboard.md) |
+| Memory | 16 MB, 2 × 8 MB LG Semicon 60 ns EDO SIMMs | [RAM](photos/motherboard/README.md) |
+| L2 cache | 256 KB pipelined burst, POST-confirmed; no COAST module | [Motherboard](motherboard.md) |
+| Graphics | Diamond Stealth 64 DRAM T PCI B1, S3 Trio64 86C764X, 2 MB | [Graphics](graphics.md) |
+| Sound | Creative CT2900 ViBRA 16S ISA, Yamaha YMF289B-S | [Sound](sound.md) |
+| Network | Surecom EP-320X-R PCI, Realtek RTL8139C | [Network](network.md) |
+| Hard disk | Fujitsu MPE3064AT-FL, 6.48 GB nominal | [Storage](storage.md) |
+| Optical (E:) | Lite-On LTN-526 IDE, 52× | [Case and drives](case-drives.md) |
+| Floppy A: | Mitsubishi MF355C-88UF, 3.5-inch 1.44 MB | [Case and drives](case-drives.md) |
+| Floppy B: | TEAC FD-55GFR 149-U, 5.25-inch 1.2 MB | [Case and drives](case-drives.md) |
+| PSU | Seventeam ST-230WHF, 230 W | [Power](power.md) |
+| Case | Total Peripherals Baby AT desktop, turbo/reset/keylock | [Case](case-drives.md), [wiring](front-panel.md) |
+| Display | BenQ FP91G+ LCD used in test photographs | [Graphics](graphics.md) |
 
-| Component | Installed |
+See the [component and evidence galleries](photos/README.md) for the original owner-supplied photographs, detailed markings and connector views.
+
+## Final firmware and storage baseline
+
+- Award Modular BIOS v4.51PG, F06, setup ID 2A59GL1C; boot sequence A,C; internal/external cache enabled.
+- 75 MHz Pentium-S, 16 MB EDO (rows 2 and 3), 256 KB pipelined burst cache reported by POST.
+- Primary master Fujitsu 6488MB LBA Mode 4; primary slave LTN526 CD-ROM Mode 4. Both Auto in CMOS. No secondary drives.
+- PCI IRQs: IDE 14, NIC 11, S3 10. Sound uses A220 I5 D1 H5 P330 T6; IRQ 5 and DMA 1/5 reserved as Legacy ISA.
+- C: system and D: driver/install sources, approximately 2 GB each; exact partition geometry and remaining capacity unrecorded. E: CD-ROM.
+
+[All final BIOS settings and PCI resources](motherboard.md) · [BIOS / POST photographs](photos/bios/README.md).
+
+## Software and boot profiles
+
+| Profile | Purpose |
 |---|---|
-| Motherboard | Lucky Star LS-P54CE Rev F; S/N 4219644; Award BIOS F06 (12 Aug 1996) |
-| CPU | Intel Pentium P54C, 75 MHz; marking PCPU3V90 SZ995 |
-| Memory | 16 MB (2 × 8 MB LG Semicon 60 ns EDO SIMMs) |
-| L2 cache | 256 KB onboard Pipelined Burst (confirmed by POST); no COAST module |
-| Video | Diamond Stealth 64 DRAM T PCI B1, S3 Trio64 86C764X, 2 MB DRAM |
-| Sound | Creative CT2900 ViBRA 16S ISA; Yamaha YMF289B-S |
-| Ethernet | Surecom EP-320X-R PCI, Realtek RTL8139C |
-| Hard disk | Fujitsu MPE3064AT-FL, 6.48 GB nominal |
-| Optical | Lite-On LTN-526 IDE, 52× |
-| A: | Mitsubishi MF355C-88UF, 3.5-inch 1.44 MB |
-| B: | TEAC FD-55GFR 149-U, 5.25-inch 1.2 MB |
-| PSU | Seventeam ST-230WHF 230 W |
-| Case | Total Peripherals Baby AT desktop, turbo/reset/keylock |
-| Display | BenQ FP91G+ LCD (used in test photos) |
+| WFW | Default after 10 seconds; native Windows network stack via NET START; run WIN manually |
+| DOSNET | Realtek RTSPKT at software interrupt 60h, mTCP DHCP and manual FTPSRV |
+| GAMING | No network stack; CD, cache and sound available for DOS games |
 
-## State at this checkpoint
+Common startup: HIMEM, EMM386 NOEMS, DOS=HIGH,UMB, UNISOUND, high-loaded SHSUCDX /C **before** SMARTDRV /X 2048 128. No DOS mouse TSR. Driver paths are D:\DRIVERS, mTCP is D:\SOFTWARE\MTCP. Windows retains Creative native SBBASIC drivers and S3 1.70.04 at 800×600, 64K colours, small fonts. Realtek NDIS and TCP/IP-32 3.11b work with Windows sharing disabled.
 
-- DOS and WFW 3.11 freshly installed. WFW starts normally, Realtek SMB access works, S3 800×600 / 64K colours / small fonts works.
-- Creative SBBASIC installed; WAV, MIDI, startup sound and 8-/16-bit DIAGNOSE tests passed. Doom and Duke3D sound/music passed earlier. Jill initially had intermittent effects with both initializers; owner subsequently reports Doom and Jill sound/music working. Longer-play regression remains useful.
-- Both floppy drive assignments confirmed; CD-ROM reads correctly as E:.
-- C: and D: each approximately 2 GB; D: retained for source/install files. The remaining nominal disk capacity is not yet accounted for.
-- Previous Creative DOS startup baseline recorded at 574 KB free conventional memory (573 KB largest executable). All three EMM386/UNISOUND profiles achieved 614K conventional free. Windows networking/sound, mTCP DHCP and FTPSRV working.
-- Actual P75 driver packages and mTCP tree received; S3 1.70.04, SBBASIC, Realtek, UNISOUND and SHSUCDX v3.10 are now included. The live mTCP configuration and FTP files are trackable in this private repository by explicit owner request.
-- Front-panel switch/LED tracing completed; turbo indicator responds, but no measured speed change. No need to repair this for normal use.
+[Startup files and deployment](config/README.md) · [Windows](windows.md) · [mTCP](mtcp.md).
 
-- Memtest86+ v4.10: seven completed passes, zero errors (1:49:02).
-- Patched Ontrack disk and file access on C: and D: confirmed. 4096 KB VCACHE scored 181,553 (+125.7% vs revised BIOS baseline); 2048 KB comparison scored 127,901. Select 4096 KB for fresh restore.
-- Exact fresh-build startup exports: SMARTDRV /X 2048 128, SHSUCDX /C high before SMARTDRV, LH RTSPKT 0x60 in DOSNET; mTCP now D:\SOFTWARE\MTCP.
-- Fresh Windows config: 32-bit disk/file access C: and D:, permanent swapfile ~50 MiB (51,408 KB active), VCACHE 4096 KB; file/print sharing disabled.
-- Full ScanDisk C: and D: (directory, FAT, file system, surface) clean. Owner reports Windows network/sound, DOS mTCP/FTP and DOS game audio working after fresh rebuild.
-- Full image acquired; see [image record](archive/image-record.md) for exact name and computed hashes. Explicit verification result not supplied.
-- Binary mode recommended in Beyond Compare; active mTCP config adds FTPSRV_CLOBBER_FILES true (post-export recommendation).
+## Findings and decisions
 
-## Documentation
+| Finding | Final approach |
+|---|---|
+| Conventional memory | Creative baseline 574K free; all three optimized profiles measured 614K before final SMARTDrive size/order changes |
+| Sound | UNISOUND 0.82a in DOS; Creative native Windows drivers. Doom and Jill sound/music confirmed; Duke3D passed earlier. Earlier intermittent Jill effects merit longer regression testing |
+| Turbo | LED responds but no measured speed change; keep wiring documented |
+| FastDisk | Micro House failed compatibility (0A); patched ONTRACKW.386 works. No known overlay required on the P75; do not install one or alter geometry |
+| Windows file access | 32-bit on C: and D:, 4096 KB VCACHE; permanent swapfile on C: (51,408 KB active, approximately 50 MiB) |
+| WinBench 3.1 | Revised BIOS baseline 80,424; disk-only 81,185; disk + file + 4 MiB cache 181,553 (+125.7%); 2 MiB comparison 127,901 |
+| SMARTDrive | 2048 KB DOS / 128 KB Windows; read cache only, load after CD redirector |
+| FTP | Use binary transfers in Beyond Compare. FTPSRV_CLOBBER_FILES true added after export; overwrite retest pending |
 
-- **[Fresh install and acceptance sequence](install.md)**
-- [Disk benchmarks](benchmarks.md)
+[Disk configuration](storage.md) · [Benchmark results and source data](benchmarks.md) · [Validation details](validation.md).
 
-- [Motherboard, BIOS and resources](motherboard.md) · [Final BIOS and POST photographs](photos/bios/README.md)
-- [Graphics](graphics.md)
-- [Sound](sound.md)
-- [Network](network.md) and [mTCP](mtcp.md)
-- [Storage](storage.md), [case and drives](case-drives.md), [power](power.md)
-- [Front-panel wiring](front-panel.md)
-- [Hardware photo gallery](photos/hardware/README.md) and [diagnostic photo index](photos/README.md)
-- [Windows installation](windows.md)
-- [Startup configuration and restore instructions](config/README.md)
-- [Driver inventory and provenance](drivers/README.md)
-- [Validation record and next steps](validation.md)
-- [Publication and privacy](PUBLICATION.md)
+## Final validation and image
 
-Final source archive, not a full disk image. Boot and Windows exports are captured, with WIN.INI from the preceding export. See [validation](validation.md) for results and remaining checks; see [change record](release-notes.md) for provenance and differences from previous checkpoint.
+- Fresh reinstall: Windows networking and sound, DOS networking/FTP and DOS game audio working.
+- Memtest86+ v4.10: **7 completed passes, zero errors** in 1:49:02.
+- Full ScanDisk on C: and D: directory structure, FAT, file system and surface scan: **no problems**.
+- Full disk image acquired; computed hashes supplied by owner.
+
+| Image record | Value |
+|---|---|
+| Filename | `retrop75-2026-12-30-final-stable.001` |
+| MD5 | `8c763cfd449ac0e3735ab551673e1f5e` |
+| SHA-1 | `804529092f7dbe7da46dab0974af2165d2cecf19` |
+
+Independent image verification/restore, Windows cross-volume binary copy/readback, and final FTP overwrite retest have not been separately reported. No blocking failure is reported; see [validation checklist](validation.md) and [image record](archive/image-record.md). Full image segments are kept outside Git.
+
+## Repository layout
+
+| Location | Purpose |
+|---|---|
+| [install.md](install.md) | **Start here for a fresh build**; ordered installation and acceptance checks |
+| [Hardware documentation](#installed-hardware) | Component identification, BIOS, connections and setup |
+| [config/](config/README.md) | Active DOS startup and final Windows exports (WIN.INI from preceding export) |
+| [drivers/](drivers/README.md) | Actual supplied driver packages, original/patched Ontrack driver separated |
+| [MTCP/](MTCP/README.md) | Runtime DOS network tree; private config and FTP password intentionally retained |
+| [media/](media/README.md) | Original Ontrack floppy image; not an instruction to install a DDO |
+| [photos/](photos/README.md) | Component-oriented galleries and diagnostics |
+| [benchmarks.md](benchmarks.md) / [CSV](benchmarks.csv) | Historical WinBench measurements |
+| [archive/](archive/README.md) | Historical snapshots, image record, provenance and checksums; not active install payload |
+| [release-notes.md](release-notes.md) | Change record, previous checkpoints and 386 carry-over |
+| [PUBLICATION.md](PUBLICATION.md) | Private repository handling and publication cautions |
+
+This is a source/restore reference archive, **not a bootable full disk image**. Owner-held DOS and Windows media are separate. The stable hardware and software settings are unchanged in the 31 December documentation reorganisation.

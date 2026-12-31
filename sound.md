@@ -1,8 +1,25 @@
 # Sound — Creative CT2900
 
-[Original component photographs](photos/hardware/sound/).
+## Identification
 
-ISA Sound Blaster 16 / ViBRA 16S; CT2504-TCQ; Yamaha YMF289B-S reported on the installed card. Retain this card rather than swapping the stable ESS card from the 386 for now.
+| Field | Installed card |
+|---|---|
+| Manufacturer / model | Creative Sound Blaster 16 Value, CT2900 |
+| Interface | ISA |
+| Audio controller | ViBRA 16S CT2504-TCQ |
+| FM synthesis | Yamaha YMF289B-S |
+| Rear label | VIBRA 16SALT; FCC ID IBACT-V16SALT |
+| Serial | S 2900 6 2 0011686 (as printed) |
+
+![CT2900 component side, ViBRA and Yamaha chips](photos/sound/ct2900-component-side.webp)
+
+![CT2900 solder side and model label](photos/sound/ct2900-solder-side.webp)
+
+[Audio/gameport bracket](photos/sound/ct2900-bracket.webp) · [Complete sound gallery](photos/sound/README.md).
+
+Retain this card rather than swapping the stable ESS card from the 386 for now.
+
+## Resources
 
 | Resource | Value |
 |---|---|

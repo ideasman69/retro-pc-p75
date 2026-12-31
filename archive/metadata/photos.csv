@@ -1,0 +1,81 @@
+path,original_filename,description,source,width,height,bytes
+photos/bios/bios-features.webp,IMG_1E9533B8-9488-497A-8D56-19FC94476066.webp,BIOS Features Setup,Owner final BIOS/POST screenshots,1536,1152,205906
+photos/bios/chipset-features.webp,IMG_E6EC142A-6BF2-40D3-98C2-C093C2022509.webp,Chipset Features Setup,Owner final BIOS/POST screenshots,1536,1152,184340
+photos/bios/integrated-peripherals.webp,IMG_A9BFB06B-3EA7-4F05-8165-5EA750987B59.webp,Integrated Peripherals,Owner final BIOS/POST screenshots,1536,1152,151278
+photos/bios/pnp-pci.webp,IMG_FBEE4945-BC30-4EFF-B5D4-59CD31F0A681.webp,PnP/PCI Configuration,Owner final BIOS/POST screenshots,1536,1152,212914
+photos/bios/post-drive-detection.webp,IMG_D8752203-11B9-4C94-B636-9FCF8F7E0863.webp,POST / firmware and drive detection,Owner final BIOS/POST screenshots,1536,1152,312450
+photos/bios/post-pci-summary.webp,IMG_7E98BE73-8068-4932-88C6-F046A99773A1.webp,POST / configuration and PCI device listing,Owner final BIOS/POST screenshots,1536,1152,261814
+photos/bios/power-management.webp,IMG_961BB95A-22E4-4250-9248-65643BB32904.webp,Power Management Setup,Owner final BIOS/POST screenshots,1536,1152,181912
+photos/bios/standard-cmos.webp,IMG_792F3303-48B2-4399-9135-78C680B199C0.webp,Standard CMOS Setup,Owner final BIOS/POST screenshots,1536,1152,168810
+photos/case-drives/case-front.webp,IMG_B23A6166-9B68-4429-BEFE-5FBE75600013.webp,Front before assembly,Owner component photographs,1536,1152,49726
+photos/case-drives/case-rear.webp,IMG_C3ABDCF8-80B3-4BDD-B84D-DC92D145577E.webp,Rear before assembly,Owner component photographs,1536,1152,135864
+photos/case-drives/front-panel/jp1-jp5-labels.jpeg,IMG_A8C3DD08-D0B5-4D04-A781-E3CD266625B0.jpeg,JP1–JP5 labels.,Owner front-panel photographs,1080,1440,348021
+photos/case-drives/front-panel/jp1-jp5-rear.jpeg,IMG_45A64960-9D59-4E8A-82AE-81FE7CCABC05.jpeg,"rear, 11-position header.",Owner front-panel photographs,1080,1440,434882
+photos/case-drives/front-panel/jp6-jp7-labels.jpeg,IMG_E9421A88-E290-44BD-8703-D73B4DAC13B9.jpeg,JP7/JP6 labels.,Owner front-panel photographs,1080,1440,364666
+photos/case-drives/front-panel/jp6-jp7-rear.jpeg,IMG_6C65B1F5-9FD7-48A4-B4FA-38E41F37E3CD.jpeg,"rear, four-position header.",Owner front-panel photographs,1080,1440,397518
+photos/case-drives/front-panel/keylock-left.jpeg,IMG_FB724267-781F-46D9-8F65-A4126FD7E4C9.jpeg,"keylock face, left position.",Owner front-panel photographs,1080,1440,240358
+photos/case-drives/front-panel/pcb-front-alternate.jpeg,IMG_1EA4BAFF-11EA-413A-A244-A77A198FEFA2.jpeg,"PCB front, alternate angle.",Owner front-panel photographs,1080,1440,383705
+photos/case-drives/front-panel/pcb-front.jpeg,IMG_82F1F2BA-80BF-480E-9014-73713C378E68.jpeg,PCB front.,Owner front-panel photographs,1080,1440,411116
+photos/case-drives/front-panel/pcb-rear-harness.jpeg,IMG_2BCB56AD-ECB2-423C-8C54-F8A2C915FEDB.jpeg,PCB rear with harnesses.,Owner front-panel photographs,1080,1440,341960
+photos/case-drives/front-panel/turbo-switch-traces.jpeg,IMG_1E4B8185-B96E-46D4-955D-C5033C65DF48.jpeg,switch solder terminals and traces.,Owner front-panel photographs,1080,1440,362486
+photos/case-drives/fujitsu-connectors.webp,IMG_1DEFC6B7-0A3F-4703-991A-3900766F1A9C.webp,IDE and power connectors,Owner component photographs,1536,1152,103572
+photos/case-drives/fujitsu-label.webp,IMG_101DF374-19E6-425F-AC8A-CD88D694B382.webp,"Model, serial and jumper diagram",Owner component photographs,1152,1536,152512
+photos/case-drives/fujitsu-pcb.jpeg,IMG_B02404FC-2ACE-4C34-A1DC-54E897A16666.jpeg,Controller PCB,Owner component photographs,1080,1440,437227
+photos/case-drives/lite-on-front.webp,IMG_83E5D469-DA63-4BE2-A8B3-976839C7D423.webp,Front face,Owner component photographs,1536,1152,78228
+photos/case-drives/lite-on-label.jpeg,IMG_989B9125-01B5-4F48-906B-BF0D14B4210B.jpeg,Top and model label,Owner component photographs,1080,1440,232178
+photos/case-drives/lite-on-rear.webp,IMG_0A8B927B-57A1-4813-BB00-75C916A05920.webp,Rear connectors,Owner component photographs,1536,1152,67198
+photos/case-drives/mitsubishi-mf355c-label-connectors.webp,IMG_58573985-7638-4C01-967F-93557A06A82C.webp,"Drive in mounting adapter, label and connectors",Owner component photographs,1536,1152,183928
+photos/case-drives/mitsubishi-mf355c-underside.webp,IMG_AEC14BDF-B5D6-4DDA-8309-A198AE6BB000.webp,Opposite side and exposed PCB,Owner component photographs,1536,1152,113174
+photos/case-drives/teac-fd55gfr-front.webp,IMG_5E7D4BDC-DFED-4415-8FE5-5818B48EA879.webp,Front face and mechanism,Owner component photographs,1536,1152,83888
+photos/case-drives/teac-fd55gfr-label.webp,IMG_BC38F5F5-57CE-446D-8158-4917DBF016EB.webp,Model label and connectors,Owner component photographs,1536,1152,124960
+photos/case-drives/teac-fd55gfr-mechanism.jpeg,IMG_EFAB7883-001C-492E-8A26-A0559FFDB97D.jpeg,Mechanism top,Owner component photographs,1080,1440,382376
+photos/case-drives/teac-fd55gfr-underside.jpeg,IMG_C974C419-B165-4FD6-9C2A-0739935617AC.jpeg,Motor and underside PCB,Owner component photographs,1080,1440,407733
+photos/diagnostics/creative-baseline-mem-list.jpeg,IMG_2536.jpeg,creative baseline mem list,Earlier Creative baseline,1536,1152,633908
+photos/diagnostics/creative-baseline-mem-summary.jpeg,IMG_2537.jpeg,creative baseline mem summary,Earlier Creative baseline,1536,1152,608561
+photos/diagnostics/gaming-final-list.webp,IMG_E3034AE3-EF4C-4586-9A60-7BF425195174.webp,gaming final list,Owner test screenshots,1536,1152,328264
+photos/diagnostics/gaming-final-summary.webp,IMG_8DEF7A98-07EE-4CDA-BEC5-D893BA362991.webp,gaming final summary,Owner test screenshots,1536,1152,298228
+photos/diagnostics/memtest-seven-passes.webp,IMG_86DF0218-BF75-4959-A6EA-73E0A817E197.webp,memtest seven passes,Owner test screenshots,1536,1152,143146
+photos/diagnostics/memtest-start.webp,IMG_16702C2C-D86A-4273-BD4B-B0189EA52D1E.webp,memtest start,Owner test screenshots,1536,1152,154956
+photos/diagnostics/mtcp-before-high-list.webp,IMG_3041A37E-B5F5-4989-B8AC-D9D588DD98C8.webp,mtcp before high list,Owner test screenshots,1536,1152,318392
+photos/diagnostics/mtcp-before-high-summary.webp,IMG_CE34B677-3413-4FE6-8693-360C236886DC.webp,mtcp before high summary,Owner test screenshots,1536,1152,333394
+photos/diagnostics/mtcp-final-list.webp,IMG_D694E88D-40A0-47EF-AF23-BD88DB42FBF9.webp,mtcp final list,Owner test screenshots,1536,1152,330322
+photos/diagnostics/mtcp-final-summary.webp,IMG_A2FDE0CC-F900-43C4-9D35-8F6338164310.webp,mtcp final summary,Owner test screenshots,1536,1152,336498
+photos/diagnostics/scandisk-c-1.webp,IMG_A2DE1A4B-3207-46AB-8053-36BCA647F86C.webp,scandisk c 1,Owner test screenshots,1536,1152,172708
+photos/diagnostics/scandisk-c-2.webp,IMG_1A0ABFB8-560B-4E44-AE1D-C1810FF3C676.webp,scandisk c 2,Owner test screenshots,1536,1152,160668
+photos/diagnostics/scandisk-d-1.webp,IMG_E67D3D8F-AB71-42F9-9064-7B690F926F3B.webp,scandisk d 1,Owner test screenshots,1536,1152,151998
+photos/diagnostics/scandisk-d-2.webp,IMG_55707768-0848-4D90-B3EC-BFA32E0BC9FE.webp,scandisk d 2,Owner test screenshots,1536,1152,191528
+photos/diagnostics/smartdrv-2048-128.webp,IMG_162E1E73-5E83-4DB7-8DB2-1BB4358DEA4D.webp,smartdrv 2048 128,Owner test screenshots,1536,1152,336092
+photos/diagnostics/wfw-before-c-list.webp,IMG_4DCDAE35-C447-41E5-8285-5D14F3F99B4A.webp,wfw before c list,Owner test screenshots,1536,1152,320716
+photos/diagnostics/wfw-before-c-summary.webp,IMG_A0665C57-4EE7-4C37-B43B-0EA300691A35.webp,wfw before c summary,Owner test screenshots,1536,1152,323162
+photos/diagnostics/wfw-final-list.webp,IMG_7550633A-61BA-4124-98AA-0AB49C2EB1BC.webp,wfw final list,Owner test screenshots,1536,1152,329908
+photos/diagnostics/wfw-final-summary.webp,IMG_A526009C-D501-4073-A91B-21AB5CB55B1F.webp,wfw final summary,Owner test screenshots,1536,1152,299460
+photos/graphics/diamond-stealth64-bracket.webp,IMG_8BDD620E-49BC-4C83-9373-95C1D2DBA926.webp,VGA bracket,Owner component photographs,1536,1152,93118
+photos/graphics/diamond-stealth64-component-side.webp,IMG_9AC2E12C-880E-425F-92D6-B5FCBD66F3EE.webp,Component side (S3 B0C2AA 9543 KC145),Owner component photographs,1536,1152,219828
+photos/graphics/diamond-stealth64-solder-side.webp,IMG_AB70117E-26A7-44DB-B022-2E1B58AC8B25.webp,Solder side,Owner component photographs,1536,1152,136516
+photos/motherboard/board-top.webp,IMG_74FE3F6B-1CB6-4887-B746-C190D06CE975.webp,Motherboard component side,Owner component photographs,1536,1152,334880
+photos/motherboard/board-underside.webp,IMG_34EC5ED1-4AB1-4EA2-8D0F-1B1C2967BF18.webp,Motherboard solder side,Owner component photographs,1536,1152,423968
+photos/motherboard/cpu-chipset-jumpers.webp,IMG_27D654FC-621F-401D-8CBD-93F68833CF1F.webp,"Pentium CPU marking, chipset and jumpers",Owner component photographs,1152,1536,307228
+photos/motherboard/cpu-cooler-installed.jpeg,IMG_C3E0159C-F37A-49F1-AF69-ADF39F83F48C.jpeg,CPU cooler installed,Owner component photographs,1080,1440,387216
+photos/motherboard/lg-edo-simms.webp,IMG_6895774A-A344-4778-8609-95401BA113CC.webp,Installed SIMMs and RAM chip markings,Owner component photographs,1536,1152,171134
+photos/motherboard/serial-4219644.webp,IMG_C7A78932-AFA0-4003-8D5B-44FD7F89F2A4.webp,ISA slots and serial label,Owner component photographs,1536,1152,172178
+photos/network/rtl8139c-component-side.webp,IMG_01D543EC-3026-42CC-AAFA-6CB33A38B054.webp,Component side and RTL8139C controller,Owner component photographs,1536,1152,94998
+photos/network/rtl8139c-solder-side.webp,IMG_1F08CAA0-51D6-4A5F-9E1E-FCFD657F8F3B.webp,Solder side and model label,Owner component photographs,1536,1152,76972
+photos/power/seventeam-st230whf-label.webp,IMG_1C25854E-8A40-42AE-B6C0-8B90FC1E0411.webp,PSU rating label,Owner component photographs,1536,1152,170938
+photos/sound/ct2900-bracket.webp,IMG_51619665-C365-46AF-9B68-A0646C585BEA.webp,Audio and gameport bracket,Owner component photographs,1536,1152,96264
+photos/sound/ct2900-component-side.webp,IMG_2C11175A-40A3-472D-BCC0-A4D411E4EA9D.webp,"Component side, ViBRA 16S and Yamaha chips",Owner component photographs,1536,1152,237746
+photos/sound/ct2900-solder-side.webp,IMG_E2EA8DEB-1040-4A73-881F-51EBB6066884.webp,Solder side and model label,Owner component photographs,1536,1152,160746
+photos/windows/bench-01-original.webp,IMG_BB34B9C7-9A39-45CD-8C9A-60D4BB9B084C.webp,bench 01 original,Owner test screenshots,1536,1152,248448
+photos/windows/bench-01-revised.webp,IMG_5267057E-838F-4A56-ACB6-AEB2A5EAF03F.webp,bench 01 revised,Owner test screenshots,1536,1152,243068
+photos/windows/bench-02-disk-only.webp,IMG_E08DCB3D-7BE8-43C9-8100-D805D1BAB067.webp,bench 02 disk only,Owner test screenshots,1536,1152,251566
+photos/windows/bench-03-cache-4096.webp,IMG_3087233F-E768-41E9-849B-A2FA7CCEED18.webp,bench 03 cache 4096,Owner test screenshots,1536,1152,238398
+photos/windows/bench-04-cache-2048.webp,IMG_CF5C33D8-22B7-45A4-91BD-49FAAF086729.webp,bench 04 cache 2048,Owner test screenshots,1536,1152,296112
+photos/windows/bios-baseline-status.webp,IMG_961952A6-4B61-4C1F-B6CA-1606A2A2AB52.webp,bios baseline status,Owner test screenshots,1536,1152,250826
+photos/windows/disk-only-first-success.jpeg,IMG_C28ADF08-A847-41BB-90AF-67EC3E3EAC13.jpeg,disk only first success,Owner test screenshots,1080,1440,433525
+photos/windows/disk-only-status.jpeg,IMG_235D64F8-31FB-427F-B993-83815DB35236.jpeg,disk only status,Owner test screenshots,1080,1440,534634
+photos/windows/file-access-4096-active.jpeg,IMG_2E4CAA30-9D15-49B4-B2AE-DC190E29EBDF.jpeg,file access 4096 active,Owner test screenshots,1080,1440,507546
+photos/windows/file-access-cache-selection.jpeg,IMG_5E917317-F598-427B-A379-CE15238DA445.jpeg,file access cache selection,Owner test screenshots,1080,1440,457141
+photos/windows/fresh-build-storage.jpeg,IMG_78709217-EC0C-4C6F-A9B4-31CA65E3F92F.jpeg,fresh build storage,Owner test screenshots,1080,1440,513930
+photos/windows/initial-virtual-memory.jpeg,IMG_7DD249BB-08A7-4CF9-84EC-0FBD2D288A57.jpeg,initial virtual memory,Owner test screenshots,1080,1440,530816
+photos/windows/microhouse-failed.webp,IMG_3D125310-C83A-4C23-BD0A-0CBD404F8AF5.webp,microhouse failed,Owner test screenshots,1536,1152,203066
+photos/windows/microhouse-installer.jpeg,IMG_32C1C625-488B-4F77-8450-AF336613491F.jpeg,microhouse installer,Owner test screenshots,1080,1440,475510
+photos/windows/temporary-swap-reverted.webp,IMG_A681E5B5-219F-4752-BEF9-00758DDED1FB.webp,temporary swap reverted,Owner test screenshots,1536,1152,255998

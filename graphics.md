@@ -1,8 +1,21 @@
 # Graphics — Diamond Stealth 64 DRAM T
 
-[Original component photographs](photos/hardware/graphics/). Final POST lists PCI 5333:8811, IRQ 10 (bus 0, device 17, function 0).
+## Identification
 
-PCI B1; S3 Trio64 86C764X, marking B0C2AA 9543 KC145. 2 MB DRAM via four Hyundai HY514260BJC-60 chips.
+| Field | Installed card |
+|---|---|
+| Manufacturer / model | Diamond Stealth 64 DRAM T PCI |
+| PCB revision | B1 |
+| Graphics chip | S3 Trio64 86C764X, B0C2AA 9543 KC145 |
+| Memory | 2 MB DRAM; four Hyundai HY514260BJC-60 chips |
+| PCI vendor:device | 5333:8811 |
+| POST resource | IRQ 10; bus 0, device 17, function 0 |
+
+![Diamond Stealth 64 component side](photos/graphics/diamond-stealth64-component-side.webp)
+
+![Diamond Stealth 64 solder side](photos/graphics/diamond-stealth64-solder-side.webp)
+
+[VGA bracket](photos/graphics/diamond-stealth64-bracket.webp) · [Complete gallery and photo provenance](photos/graphics/README.md).
 
 ## Windows
 

@@ -23,7 +23,7 @@
 
 ## Conventional memory before new boot menu
 
-Source: [MEM screenshot 1](photos/diagnostics/IMG_2536.jpeg), [MEM screenshot 2](photos/diagnostics/IMG_2537.jpeg); Creative initializer baseline after reinstall. Exact startup files preserved in archive.
+Source: [MEM screenshot 1](photos/diagnostics/creative-baseline-mem-list.jpeg), [MEM screenshot 2](photos/diagnostics/creative-baseline-mem-summary.jpeg); Creative initializer baseline after reinstall. Exact startup files preserved in archive.
 
 | Measurement | Bytes | Display |
 |---|---:|---:|
@@ -50,6 +50,10 @@ All three display 614K conventional free and largest executable. Before /C, WFW 
 
 ## RAM diagnostic
 Memtest86+ v4.10: Pentium 74.5 MHz, Intel i430VX, 16 MB, cache on, ECC off, standard tests. Seven passes, zero errors, after 1:49:02; eighth pass 41% underway. L2 unknown to Memtest (not proof absent); final POST separately reports 256K Pipelined Burst L2. This supports RAM stability, not all hardware.
+
+![Memtest86+ seven passes, zero errors](photos/diagnostics/memtest-seven-passes.webp)
+
+See [diagnostic gallery and provenance](photos/diagnostics/README.md) for all memory, cache and disk checks.
 
 ## Final fresh build — 30 December 2026
 

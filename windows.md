@@ -7,4 +7,8 @@ Fresh install acceptance: native Windows networking and sound working. See [fres
 5. Install Logitech PS/2 Windows mouse driver; no DOS CuteMouse by choice. Apply [startup profiles](config/README.md) after installers finish.
 6. Configure [patched Ontrack and VCACHE](storage.md#32-bit-windows-disk-and-file-access). Permanent ~50 MiB swapfile on C: (SYSTEM.INI 51440 KB; active UI 51408 KB); disk and file access enabled for C:/D:, 4096 KB file cache.
 
+![Final Windows virtual memory and active disk/file access](photos/windows/fresh-build-storage.jpeg)
+
+[Windows photo gallery](photos/windows/README.md) · [WinBench results](benchmarks.md).
+
 [Final Windows exports](config/windows/README.md) are reference settings after normal driver installation. Do not overwrite with historical [Micro House INIs](archive/config/windows-microhouse/README.md). No PWL or swapfile is bundled. WIN.INI comes from the preceding export; CONTROL.INI not supplied.
